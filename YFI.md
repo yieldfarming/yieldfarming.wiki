@@ -37,5 +37,5 @@ When Andre Cronje created the YFI token he simultaneously announced his intentio
 Participation in governance allows YFI-holders to stake a claim to rewards acquired within the yearn.finance ecosystem. In order to receive these rewards it is necessary to carry out the following actions:
 
 * Acquire and stake at least 1000 YFI-accruing BPT tokens
-* Vote in at least one governance proposal
+* Vote in at least one governance proposal (NOTE: Your tokens are locked until 17280 blocks after your last vote)
 * Stake YFI tokens to at [ygov.finance](https://ygov.finance/stake) in order to receive a share of the rewards pro rata. 
