@@ -1,3 +1,21 @@
+## Products & Documentation
+
+### Live products
+* [yearn.finance - Profit Switching Lender to Optimize Lending Yields](https://yearn.finance)
+* [yswap.exchange - Single sided automated market maker](https://yswap.exchange)
+* [ygov.finance - Governance and Reward Pool Portal](https://ygov.finance)
+
+### Testnet products
+* [yliquidate.finance - 0 capital automated liquidations for Aave](https://yliquidate.finance)
+* [iborrow.finance - Credit delegation vaults for smart contract to smart contract lending](https://iborrow.finance)
+* [ileverage.finance - Leveraged DAI / USDC vault shorts (disabled)](https://ileverage.finance)
+
+### Documentation & Forums
+* [gov.yearn.finance - Governance Forum](https://gov.yearn.finance)
+* [docs.yearn.finance - Documentation](https://docs.yearn.finance/)
+* [GitHub Repo](https://github.com/iearn-finance)
+
+
 ## About
 
 YFI is the governance token of the yearn.finance ecosystem. Created by [Andre Conje](https://github.com/andrecronje) on [July 17th of 2020](https://etherscan.io/tx/0x2be159ec8b6ef17cb7262e2379efc2d2ad7253cbba0c864189fa6e050418cf94), it allows for the decentralized governance of control mechanisms, fees, and other system parameters. It has no value.
