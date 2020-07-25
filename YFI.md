@@ -24,7 +24,7 @@ Despite being completely valueless, demand for the YFI token combined with the m
 
 ## Earning YFI
 
-As of July 21st, 2020, their are currently three approaches to earning YFI:
+As of July 21st, 2020, there are currently three approaches to earning YFI:
 
 ### Method 1 - Participation in the curve.fy pool
 
